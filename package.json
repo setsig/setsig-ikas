@@ -1,0 +1,27 @@
+{
+  "name": "@setsig/ikas",
+  "version": "1.0.0",
+  "description": "setsig Proof-of-Physical-Presence integration for ikas e-commerce storefronts and Admin Kiosk",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "keywords": [
+    "setsig",
+    "ikas",
+    "presence-verification",
+    "checkin",
+    "kiosk"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}
