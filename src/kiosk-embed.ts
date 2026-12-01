@@ -23,12 +23,13 @@ export function createIkasAdminKioskEmbed(options: KioskEmbedOptions): KioskEmbe
     venue_id: options.venueId,
     pk: options.publishableKey,
     refresh: String(refreshSeconds),
+    locale,
     client: SETSIG_CLIENT_HEADER,
   });
 
   return {
-    iframeUrl: `${cleanMarketingBase}/${locale}/kiosk?${params.toString()}`,
-    qrEndpoint: `${cleanApiBase}/v1/venues/${encodeURIComponent(options.venueId)}/qr`,
+    iframeUrl: `${cleanMarketingBase}/kiosk?${params.toString()}`,
+    qrEndpoint: `${cleanApiBase}/v1/tokens/generate`,
     headers: {
       Authorization: `Bearer ${options.publishableKey}`,
       'X-Setsig-Client': SETSIG_CLIENT_HEADER,
