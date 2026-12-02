@@ -4,7 +4,29 @@
   "description": "setsig Proof-of-Physical-Presence integration for ikas e-commerce storefronts and Admin Kiosk",
   "type": "module",
   "main": "./dist/index.js",
+  "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://setsig.com/en/integrations",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/setsig/setsig-ikas.git"
+  },
+  "author": "setsig.com",
   "scripts": {
     "typecheck": "tsc --noEmit",
     "build": "tsc"
